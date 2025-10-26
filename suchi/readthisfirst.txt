@@ -1,0 +1,21 @@
+To setup you need:
+Xammp Server 
+Open Apache and Mysql in the xammp control panel 
+open any browser
+
+**Make Sure your file structure looks like C:\xampp\htdocs\suchi before proceeding **
+
+goto localhost/phpmyadmin and create a new database name suchi. 
+copy and paste all the code from the suchi.sql file on sql option of the database and enter go. 
+
+now on new tab on browser enter 
+localhost/suchi/login.php.
+create new user by going to sign up or if you wish to login as admin: 
+
+Admin Login:
+
+Username: admin
+Password: admin123 
+
+Enjoy trying this free software made by nischal khanal. 
+Follow on X: nischal_knl. 

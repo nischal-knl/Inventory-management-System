@@ -1,0 +1,64 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    /* Very faint orangey background using a light orange with low opacity */
+    background-color: rgba(249, 170, 51, 0.1); /* 10% opacity of the button color #F9AA33 */
+    color: #222831;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 360px;
+    
+}
+.registering {
+    display: block;         
+     margin: 12px auto;        
+    text-align: center;     
+    margin-top: 15px;        
+    color: #2980b9;         
+    text-decoration: none;   
+    font-size: 14px;        
+}
+h2 {
+    color: #344955;
+    text-align: center;
+    margin-bottom: 20px;
+}
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #232F34;
+}
+.error {
+    color: red;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+

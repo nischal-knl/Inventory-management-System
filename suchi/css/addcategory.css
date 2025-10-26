@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #2c3e50;
+    padding: 20px;
+    color: #ecf0f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: fixed;
+    height: 100vh;
+    top: 0;
+    left: 0;
+}
+
+.sidebar .logo {
+    text-align: center;
+    margin-bottom: 30px;
+    width: 100px;
+    height: 120px;
+}
+
+.sidebar .logo img { width: 80px !important; height: auto; }
+
+.sidebar h2 {
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    width: 100%;
+}
+
+.sidebar nav ul li {
+    margin: 15px 0;
+}
+
+.sidebar nav ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar nav ul li a:hover {
+    background-color: #34495e;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    background-color: #ffffff;
+    margin-left: 220px;
+}
+
+.main-content h1,
+.main-content h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.success-msg {
+    color: #27ae60;
+    background-color: #ecf9f1;
+    padding: 10px 15px;
+    border-left: 5px solid #2ecc71;
+    margin-bottom: 20px;
+}
+
+.error-msg {
+    color: #c0392b;
+    background-color: #fdecea;
+    padding: 10px 15px;
+    border-left: 5px solid #e74c3c;
+    margin-bottom: 20px;
+}
+
+.category-form {
+    max-width: 800px;
+    margin-bottom: 40px;
+}
+
+.category-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.category-form input,
+.category-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bdc3c7;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.inline-range { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 16px; }
+.inline-range input[type="range"] { width: 220px; height: 4px; }
+
+/* Relation value badge (works inside or outside inline-range) */
+#relVal {
+    display: inline-block;
+    min-width: 26px;
+    padding: 4px 8px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2c3e50;
+    background: #eef5ff;
+    border: 1px solid #dbe9ff;
+    border-radius: 999px;
+    text-align: center;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+.category-form button {
+    padding: 10px 20px;
+    background-color: #2980b9;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.category-form button:hover {
+    background-color: #3498db;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table thead {
+    background-color: #ecf0f1;
+}
+
+table th,
+ table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background-color: #f9f9f9;
+}
+.delete-btn {
+    color: #e74c3c;
+    font-size: 18px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+    color: #c0392b;
+}
+
